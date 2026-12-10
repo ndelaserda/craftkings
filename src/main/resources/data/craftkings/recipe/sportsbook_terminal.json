@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "GEG",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:gold_ingot",
+    "E": "minecraft:emerald",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "craftkings:sportsbook_terminal",
+    "count": 1
+  }
+}

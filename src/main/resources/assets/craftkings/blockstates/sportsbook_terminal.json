@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "craftkings:block/sportsbook_terminal"
+    },
+    "facing=east": {
+      "model": "craftkings:block/sportsbook_terminal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "craftkings:block/sportsbook_terminal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "craftkings:block/sportsbook_terminal",
+      "y": 270
+    }
+  }
+}

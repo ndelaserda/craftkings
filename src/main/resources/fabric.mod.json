@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "craftkings",
+	"version": "${version}",
+	"name": "CraftKings",
+	"description": "A Minecraft sportsbook mod! Build parlays on real-life NFL, NBA, MLB, and NHL games using metals, diamonds, and emeralds.",
+	"authors": [
+		"Nick DeLaSerda"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/craftkings/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.craftkings.CraftKingsMod"
+		],
+		"client": [
+			"com.craftkings.client.CraftKingsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

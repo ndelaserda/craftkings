@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "GEG",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass_pane",
+    "E": "minecraft:emerald",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "craftkings:craftkings_phone",
+    "count": 1
+  }
+}
