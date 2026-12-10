@@ -40,6 +40,10 @@ logs/
 .env
 .env.*
 
+# local publishing assets
+
+curseforge/
+
 # java
 
 hs_err_*.log
